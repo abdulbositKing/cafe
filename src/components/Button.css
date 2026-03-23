@@ -1,0 +1,56 @@
+.custom-btn {
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+}
+
+.custom-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Variantlar */
+.btn-primary {
+  background-color: #ff9f43;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #ee5253;
+}
+
+.btn-secondary {
+  background-color: #2c3e50;
+  color: white;
+}
+
+.btn-danger {
+  background-color: #ff4d4d;
+  color: white;
+}
+
+.btn-success {
+  background-color: #2ecc71;
+  color: white;
+}
+
+/* Hajmlar */
+.btn-sm {
+  padding: 5px 12px;
+  font-size: 12px;
+}
+.btn-md {
+  padding: 10px 20px;
+  font-size: 14px;
+}
+.btn-lg {
+  padding: 15px 30px;
+  font-size: 18px;
+  width: 100%;
+}

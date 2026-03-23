@@ -1,0 +1,56 @@
+.cart-page {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.cart-container {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.cart-items-list {
+  flex: 2;
+}
+
+.cart-summary {
+  flex: 1;
+  background: #f9f9f9;
+  padding: 25px;
+  border-radius: 12px;
+  height: fit-content;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  font-size: 16px;
+}
+
+.summary-row.total {
+  border-top: 2px solid #ddd;
+  padding-top: 15px;
+  font-weight: bold;
+  font-size: 20px;
+  color: #2ecc71;
+}
+
+.cart-actions {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.cart-empty {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+/* Mobil qurilmalar uchun */
+@media (max-width: 768px) {
+  .cart-container {
+    flex-direction: column;
+  }
+}
